@@ -1,0 +1,2 @@
+This project presents an interactive Power BI dashboard designed to analyze European bank loan data. It provides insights into loan distribution, customer profiles, and risk factors, helping to understand lending patterns and support better financial decision-making
+The objective of this project is to analyze loan data to identify key factors affecting loan approval, assess risk levels, and uncover patterns in customer borrowing behavior
